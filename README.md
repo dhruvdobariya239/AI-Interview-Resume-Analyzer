@@ -84,7 +84,7 @@ mongod --dbpath /data/db
 1. Go to [mongodb.com/atlas](https://www.mongodb.com/atlas/database)
 2. Create a free M0 cluster
 3. Get your connection string, e.g.:
-   `mongodb+srv://user:pass@cluster.mongodb.net/ai_interview_db`
+   
 
 ---
 
@@ -99,8 +99,8 @@ npm install
 cp .env.example .env
 
 # Edit .env:
-# MONGO_URI=mongodb://localhost:27017/ai_interview_db   (local)
-# MONGO_URI=mongodb+srv://...                           (Atlas)
+# MONGO_URI= (local)
+# MONGO_URI= (Atlas)
 # PORT=5000
 
 # Start backend
